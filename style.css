@@ -120,7 +120,7 @@ footer {
 @media screen and (width > 768px) {
   main {
     grid-template-areas:
-      +"classroom student school"
+      "classroom student school"
       "classroom teacher graduation";
   }
 }
