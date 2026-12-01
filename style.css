@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+}
+
+body {
+  background-color: #2854fe;
+  font-family: "Inter", sans-serif;
+  color: white;
+}
+
+header {
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+main {
+  display: grid;
+  grid-template-areas:
+    "classroom"
+    "student"
+    "school"
+    "teacher"
+    "graduation";
+}
+
+.classroom {
+  display: flex;
+  padding: 10px;
+  grid-area: classroom;
+  border-width: 1px, 0px, 0px, 1px;
+  border-style: solid;
+  border-color: #4784ff;
+  gap: 24px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+h1 {
+  font-weight: 500;
+  font-size: 44px;
+}
+
+.student {
+  grid-area: student;
+}
+
+.school {
+  grid-area: school;
+}
+
+.teacher {
+  grid-area: teacher;
+}
+
+.graduation {
+  grid-area: graduation;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bottom {
+  display: flex;
+  flex-direction: column;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 264px;
+  border-width: 1px, 0px, 0px, 1px;
+  border-style: solid;
+  border-color: #4784ff;
+  padding: 10px;
+}
+
+.title {
+  color: white;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.desc {
+  color: #e4ebff;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.number {
+  font-weight: 500;
+  font-size: 36px;
+}
+
+footer {
+  padding: 10px;
+}
+
+@media screen and (width > 375px) {
+  main {
+    grid-template-areas:
+      "classroom classroom"
+      "classroom classroom"
+      "student school"
+      "teacher graduation";
+  }
+  footer {
+    display: flex;
+    justify-content: space-between;
+  }
+  .classroom {
+    align-items: start;
+  }
+}
+
+@media screen and (width > 768px) {
+  main {
+    grid-template-areas:
+      +"classroom student school"
+      "classroom teacher graduation";
+  }
+}
